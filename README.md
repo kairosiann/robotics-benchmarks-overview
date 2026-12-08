@@ -32,6 +32,16 @@ curl -G http://127.0.0.1:8766/api/search \
 
 See [TASK_API.md](TASK_API.md) for model tool-client examples and [task-api.openapi.json](task-api.openapi.json) for the OpenAPI schema. A hosted model needs a tool client that can reach this local service.
 
+## Use it from an AI agent
+
+An MCP server and a review skill let an agent (Claude Code, Claude Desktop, Cursor and others) check a proposed benchmark task against this catalog: search for precedent, read full task records, and write a review with sources. In Claude Code:
+
+```sh
+claude plugin install benchmark-review --marketplace kairosiann/robotics-benchmarks-overview
+```
+
+Then ask "Review this benchmark task: ...". [REVIEW_AGENT.md](REVIEW_AGENT.md) covers other agents, the tools, adding your team's own notes, and limits.
+
 ## Rebuild from the retained snapshot
 
 ```sh

@@ -6,3 +6,6 @@ _site/
 desktop*.png
 mobile*.png
 
+
+# Team notes for the review agent are private; keep them out of this public repository.
+findings/

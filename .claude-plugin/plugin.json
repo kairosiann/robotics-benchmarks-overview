@@ -1,0 +1,28 @@
+{
+  "name": "benchmark-review",
+  "description": "Review a proposed robot benchmark task against about 2,900 published tasks (LIBERO, RoboCasa, BEHAVIOR, ManiSkill, RLBench, CALVIN, HARP-Bench and others) and your team's own pilot notes. Adds a local, read-only MCP server and a review skill.",
+  "author": {
+    "name": "kairosiann",
+    "url": "https://github.com/kairosiann"
+  },
+  "homepage": "https://kairosiann.github.io/robotics-benchmarks-overview/",
+  "repository": "https://github.com/kairosiann/robotics-benchmarks-overview",
+  "keywords": ["robotics", "benchmark", "evaluation", "review", "mcp"],
+  "userConfig": {
+    "findings_dir": {
+      "type": "string",
+      "title": "Team findings folder",
+      "description": "Optional. Absolute path to a folder of Markdown notes from your team's pilots and reviews. Leave empty to use the published catalog only.",
+      "default": ""
+    }
+  },
+  "mcpServers": {
+    "catalog": {
+      "command": "uv",
+      "args": ["run", "--quiet", "${CLAUDE_PLUGIN_ROOT}/mcp_server.py"],
+      "env": {
+        "FINDINGS_DIR": "${user_config.findings_dir}"
+      }
+    }
+  }
+}
