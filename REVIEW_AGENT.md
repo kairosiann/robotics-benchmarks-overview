@@ -25,7 +25,7 @@ claude plugin marketplace add kairosiann/robotics-benchmarks-overview
 claude plugin install benchmark-review@robotics-benchmarks
 ```
 
-Start a new Claude Code session and ask: "Review this benchmark task: ...". The skill loads when the request matches. `/mcp` should list `plugin:benchmark-review:catalog` as connected. The first install downloads about 50 MB and uses about 200 MB of disk, because the plugin is this whole repository.
+Start a new Claude Code session and ask: "Review this benchmark task: ...". The skill loads when the request matches. `/mcp` should list `plugin:benchmark-review:catalog` as connected. The install takes a few seconds and uses about 440 MB of disk, because the plugin is this whole repository, sources included.
 
 To add your team's notes (see [Team findings](#team-findings)), set the plugin's one option to the folder's absolute path:
 
