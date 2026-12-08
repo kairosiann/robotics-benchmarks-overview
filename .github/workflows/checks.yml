@@ -34,3 +34,7 @@ jobs:
           python3 build_report.py
           python3 build_site.py
           python3 validate_site.py
+      - name: Check the MCP server end to end
+        run: |
+          python3 -m pip install --quiet uv
+          uv run test_mcp_server.py

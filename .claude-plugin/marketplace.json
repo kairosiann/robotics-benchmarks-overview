@@ -1,0 +1,15 @@
+{
+  "name": "robotics-benchmarks",
+  "description": "Tools for reviewing robot benchmark task proposals against the robotics benchmarks catalog.",
+  "owner": {
+    "name": "kairosiann",
+    "url": "https://github.com/kairosiann"
+  },
+  "plugins": [
+    {
+      "name": "benchmark-review",
+      "source": "./",
+      "description": "Review a proposed robot benchmark task against about 2,900 published tasks and your team's pilot notes."
+    }
+  ]
+}
